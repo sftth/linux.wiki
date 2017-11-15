@@ -9,6 +9,12 @@ mv -r 원본폴더 목적지폴더
 rm -rf 폴더
 
 ## 2. Httpd 관련
+#### check httpd list
+yum list httpd<br>
+#### install httpd
+yum install httpd
+#### 설치확인
+rpm -qa httpd <br>
 #### /etc/httpd/modules/mod_jk.so: invalid ELF header
 설치 버전: Apache 2.2.34 <br>
 설치 방법: yum install httpd <br>
@@ -17,7 +23,8 @@ rm -rf 폴더
 해결 방법: https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/linux/jk-1.2.28/x86_64/ 접속 <br>
           mod_jk-1.2.28-httpd-2.2.X.so 다운로드<br>
           mod_js.so 이름변경<br>
-          /etc/httpd/moduels/에 copy & paste
+          /etc/httpd/moduels/에 copy & paste<br>
+
 
 
 ## 3. Postgre 관련
