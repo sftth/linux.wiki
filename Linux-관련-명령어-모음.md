@@ -21,10 +21,10 @@ rpm -qa httpd <br>
 설치 경로: /etc/httpd (설치시 지정할 수 없음) <br>
 에러 원인: /etc/httpd/modules/mod_jk.so의 버전이 apache 2.2.34와 맞지 않음.
 해결 방법: 
-`> https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/linux/jk-1.2.28/x86_64/ 접속`<br>
-`> mod_jk-1.2.28-httpd-2.2.X.so 다운로드`<br>
-`> mod_js.so 이름변경<br>`
-`> /etc/httpd/moduels/에 copy & paste`<br>
+> `https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/linux/jk-1.2.28/x86_64/ 접속`<br>
+> `mod_jk-1.2.28-httpd-2.2.X.so 다운로드`<br>
+> `mod_js.so 이름변경<br>`
+> `/etc/httpd/moduels/에 copy & paste`<br>
 
 ## 3. Apache & Tomcat 연동
 
