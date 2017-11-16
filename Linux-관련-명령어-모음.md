@@ -28,8 +28,8 @@ rpm -qa httpd <br>
 - https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/에서 mod_jk 다운로드 <br>
 - $APACHE_HOME/modules 디렉토리에 복사<br>
 - httpd.conf 파일의 LoadModule 부분에 mod_jk Module을 추가<br>
-- LoadModule jk_module modules/mod_jk.so
-
+- > LoadModule jk_module modules/mod_jk.so
+-  workers.properties 파일 설정<br>
 
 ## 3. Postgre 관련
 #### 
