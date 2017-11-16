@@ -32,12 +32,12 @@ rpm -qa httpd <br>
 -  workers.properties 파일 설정<br>
   > $APACHE_HOME/conf/workers.properties 파일을 아래 예제와 같이 생성
 - workers.properties 파일은 일반적으로 httpd.conf 파일과 같은 디렉토리에 위치<br>
-  `worker.list=sample`
-  `# 톰캣 server.xml 파일 AJP/1.3 Connector의 Port를 입력한다.`
-  `worker.sample.port=8009`
-  `# 톰탯 server 호스트`
-  `worker.sample.host=localhost`
-  `# 아파치 + 톰캣 통신 프로토콜`
+  `worker.list=sample`<br>
+  `# 톰캣 server.xml 파일 AJP/1.3 Connector의 Port를 입력한다.`<br>
+  `worker.sample.port=8009`<br>
+  `# 톰탯 server 호스트`<br>
+  `worker.sample.host=localhost`<br>
+  `# 아파치 + 톰캣 통신 프로토콜`<br>
   `worker.sample.type=ajp13`
 
 ## 3. Postgre 관련
