@@ -67,12 +67,12 @@ rpm -qa httpd <br>
 
 ###3.5 Tomcat의 server.xml수정
 - <Context> 태그의 docBase 디렉토리를 Apache HTTP Server 설정과 동일하게 Tomcat 서버의 webapps/ROOT 디렉토리를 절대경로로 지정
-> `<Host name="localhost"  appBase="webapps"`
->            `unpackWARs="true" autoDeploy="true"`
->            `xmlValidation="false" xmlNamespaceAware="false">`
->  `<Context path="" docBase="C:\dev\apache-tomcat-6.0.32\webapps\ROOT" reloadable="true"/>`
->  `..`
-> `</Host>`
+> `<Host name="localhost"  appBase="webapps"`<br>
+>            `unpackWARs="true" autoDeploy="true"`<br>
+>            `xmlValidation="false" xmlNamespaceAware="false">`<br>
+>  `<Context path="" docBase="C:\dev\apache-tomcat-6.0.32\webapps\ROOT" reloadable="true"/>`<br>
+>  `..`<br>
+> `</Host>`<br>
 
 ## 3. Postgre 관련
 #### 
