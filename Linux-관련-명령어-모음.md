@@ -24,7 +24,11 @@ rpm -qa httpd <br>
           mod_jk-1.2.28-httpd-2.2.X.so 다운로드<br>
           mod_js.so 이름변경<br>
           /etc/httpd/moduels/에 copy & paste<br>
-
+## 3. Apache & Tomcat 연동
+- https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/에서 mod_jk 다운로드 <br>
+- $APACHE_HOME/modules 디렉토리에 복사<br>
+- httpd.conf 파일의 LoadModule 부분에 mod_jk Module을 추가<br>
+- LoadModule jk_module modules/mod_jk.so
 
 
 ## 3. Postgre 관련
