@@ -1,29 +1,30 @@
 ## 1.리눅스 명령어 관련
-#### 리눅스 서버 파일 및 폴더 전체 삭제
+#### 1.1 리눅스 서버 파일 및 폴더 전체 삭제
 rm -rf ./* 
-#### 리눅스 폴더 복사
+#### 1.2 리눅스 폴더 복사
 cp -r 원본폴더 목적지폴더
-#### 리눅스 폴더 이동
+#### 1.3 리눅스 폴더 이동
 mv -r 원본폴더 목적지폴더
-#### 리눅스 폴더 삭제
+#### 1.4 리눅스 폴더 삭제
 rm -rf 폴더
 
 ## 2. Httpd 관련
-#### check httpd list
+#### 2.1 check httpd list
 yum list httpd<br>
-#### install httpd
+#### 2.2 install httpd
 yum install httpd
-#### 설치확인
+#### 2.3 설치확인
 rpm -qa httpd <br>
-#### /etc/httpd/modules/mod_jk.so: invalid ELF header
+## 3. 에러관련: /etc/httpd/modules/mod_jk.so: invalid ELF header
 설치 버전: Apache 2.2.34 <br>
 설치 방법: yum install httpd <br>
 설치 경로: /etc/httpd (설치시 지정할 수 없음) <br>
 에러 원인: /etc/httpd/modules/mod_jk.so의 버전이 apache 2.2.34와 맞지 않음.
-해결 방법: https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/linux/jk-1.2.28/x86_64/ 접속 <br>
-          mod_jk-1.2.28-httpd-2.2.X.so 다운로드<br>
-          mod_js.so 이름변경<br>
-          /etc/httpd/moduels/에 copy & paste<br>
+해결 방법: 
+`> https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/linux/jk-1.2.28/x86_64/ 접속`<br>
+`> mod_jk-1.2.28-httpd-2.2.X.so 다운로드`<br>
+`> mod_js.so 이름변경<br>`
+`> /etc/httpd/moduels/에 copy & paste`<br>
 
 ## 3. Apache & Tomcat 연동
 
