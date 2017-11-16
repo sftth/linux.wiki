@@ -75,6 +75,6 @@
 >  `<Context path="" docBase="C:\dev\apache-tomcat-6.0.32\webapps\ROOT" reloadable="true"/>`<br>
 >  `..`<br>
 > `</Host>`<br>
-
+#### 출처 : http://wiki.gurubee.net/pages/viewpage.action?pageId=26739703&
 ## 3. Postgre 관련
 #### 
