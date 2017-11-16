@@ -38,7 +38,7 @@
 #### 3.2 workers.properties파일 설정
 - workers.properties 파일 설정<br>
 - $APACHE_HOME/conf/workers.properties 파일을 아래 예제와 같이 생성
->`worker.list=sample`<br>`
+>`worker.list=sample`<br>
 >`# 톰캣 server.xml 파일 AJP/1.3 Connector의 Port를 입력한다.`<br>
 >`worker.sample.port=8009`<br>
 >`# 톰탯 server 호스트`<br>
