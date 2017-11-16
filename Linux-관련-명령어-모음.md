@@ -1,20 +1,21 @@
 ## 1.리눅스 명령어 관련
 #### 1.1 리눅스 서버 파일 및 폴더 전체 삭제
-rm -rf ./* 
+> `rm -rf ./*` 
 #### 1.2 리눅스 폴더 복사
-cp -r 원본폴더 목적지폴더
+> `cp -r 원본폴더 목적지폴더`
 #### 1.3 리눅스 폴더 이동
-mv -r 원본폴더 목적지폴더
+> `mv -r 원본폴더 목적지폴더`
 #### 1.4 리눅스 폴더 삭제
-rm -rf 폴더
+> `rm -rf 폴더`
 
 ## 2. Httpd 관련
 #### 2.1 check httpd list
-yum list httpd<br>
+> `yum list httpd`
 #### 2.2 install httpd
-yum install httpd
+> `yum install httpd`
 #### 2.3 설치확인
-rpm -qa httpd <br>
+> `rpm -qa httpd`
+
 ## 3. 에러관련: /etc/httpd/modules/mod_jk.so: invalid ELF header
 설치 버전: Apache 2.2.34 <br>
 설치 방법: yum install httpd <br>
