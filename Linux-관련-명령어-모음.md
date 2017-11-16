@@ -13,8 +13,10 @@
 > `yum list httpd`
 #### 2.2 install httpd
 > `yum install httpd`
-#### 2.3 설치확인
+#### 2.3 설치 패키지확인
 > `rpm -qa httpd`
+#### 2.4 설치 경로검색
+> `rpm -ql httpd`
 
 ## 3. 에러관련: /etc/httpd/modules/mod_jk.so: invalid ELF header
 설치 버전: Apache 2.2.34 <br>
