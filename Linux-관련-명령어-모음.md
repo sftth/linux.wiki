@@ -91,5 +91,5 @@ Java Class Reference<br>
 * JDK 1.4 = 48
 * JDK 1.3 = 47
 * JDK 1.2 = 46
-* JDK 1.1 = 45
+* JDK 1.1 = 45 <br>
 The error regarding the unsupported majaor.minor version is because during compile time you are using a higher JDK and a lower JDK during runtime.<br>
