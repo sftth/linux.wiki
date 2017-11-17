@@ -79,4 +79,17 @@
 > `</Host>`<br>
 #### 출처 : http://wiki.gurubee.net/pages/viewpage.action?pageId=26739703&
 ## 3. Postgre 관련
-#### 
+## 4. JDK 관련
+* TCServerMain : Unsupported major.minor version 52.0
+This issue is because of Java version mismatch.<br>
+Java Class Reference<br>
+* J2SE 9 = 53
+* J2SE 8 = 52
+* J2SE 7 = 51
+* J2SE 6.0 = 50
+* J2SE 5.0 = 49
+* JDK 1.4 = 48
+* JDK 1.3 = 47
+* JDK 1.2 = 46
+* JDK 1.1 = 45
+The error regarding the unsupported majaor.minor version is because during compile time you are using a higher JDK and a lower JDK during runtime.<br>
