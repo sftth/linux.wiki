@@ -103,3 +103,8 @@ Java Class Reference<br>
 * JDK 1.2 = 46
 * JDK 1.1 = 45 <br>
 The error regarding the unsupported majaor.minor version is because during compile time you are using a higher JDK and a lower JDK during runtime.<br>
+#### Linux Java version 확인
+java -version
+#### Linux 변경할 Java 목록 확인
+update-alternatives --config java
+
