@@ -29,15 +29,15 @@
 > `mod_js.so 이름변경<br>`
 > `/etc/httpd/moduels/에 copy & paste`<br>
 
-## 3. Apache & Tomcat 연동
+## 4. Apache & Tomcat 연동
 
-#### 3.1 mod_jk다운도르 및 설정
+#### 4.1 mod_jk다운도르 및 설정
 - https://archive.apache.org/dist/tomcat/tomcat-connectors/jk/binaries/에서 mod_jk 다운로드 <br>
 - $APACHE_HOME/modules 디렉토리에 복사<br>
 - httpd.conf 파일의 LoadModule 부분에 mod_jk Module을 추가<br>
 > `LoadModule jk_module modules/mod_jk.so`
 
-#### 3.2 workers.properties파일 설정
+#### 4.2 workers.properties파일 설정
 - workers.properties 파일 설정<br>
 - $APACHE_HOME/conf/workers.properties 파일을 아래 예제와 같이 생성
 >`worker.list=sample`<br>
@@ -49,12 +49,12 @@
 >`worker.sample.type=ajp13`
 - workers.properties 파일은 일반적으로 httpd.conf 파일과 같은 디렉토리에 위치<br>
 
-#### 3.3 workers.properties 경로 지정
+#### 4.3 workers.properties 경로 지정
 - httpd.conf파일에 workers.properties파일 경로를 지정
 > `# workers.properties 파일 추가`<br>
 > `JkWorkersFile conf/workers.properties`<br>
 
-#### 3.4 VirtualHost 설정 변경
+#### 4.4 VirtualHost 설정 변경
 - $APACHE_HOME/conf/vhosts/extra/httpd-vhost.conf 파일의 VirtualHost의 DocumentRoot를 Tomcat 디렉토리로 변경<br>
 - JkMount 설정을 추가
 > `NameVirtualHost *:80`<br>
@@ -69,7 +69,7 @@
 > `JkMount  /examples/* sample`<br>
 > `</VirtualHost>`<br>
 
-#### 3.5 Tomcat의 server.xml수정
+#### 4.5 Tomcat의 server.xml수정
 - <Context> 태그의 docBase 디렉토리를 Apache HTTP Server 설정과 동일하게 Tomcat 서버의 webapps/ROOT 디렉토리를 절대경로로 지정
 > `<Host name="localhost"  appBase="webapps"`<br>
 >            `unpackWARs="true" autoDeploy="true"`<br>
@@ -78,7 +78,7 @@
 >  `..`<br>
 > `</Host>`<br>
 #### 출처 : http://wiki.gurubee.net/pages/viewpage.action?pageId=26739703&
-## 3. Postgre 관련
+## 5. Postgre 관련
 #### Postgresql 전체 테이블 조회
 select tablename from pg_tables;
 #### Postgresql 테이블 목록 가져오기
@@ -89,7 +89,7 @@ select datname from pg_database
 select datname from pg_database where datistemplate = false
 #### Postgresql 현재 db의 전체 스키마 조회
 select nspname from pg_catalog.pg_namespace
-## 4. JDK 관련
+## 6. JDK 관련
 * TCServerMain : Unsupported major.minor version 52.0
 This issue is because of Java version mismatch.<br>
 Java Class Reference<br>
@@ -107,4 +107,8 @@ The error regarding the unsupported majaor.minor version is because during compi
 java -version
 #### Linux 변경할 Java 목록 확인
 update-alternatives --config java
-
+## 7. Cassandra 관련
+#### 7.1 cqlsh 버전 확인
+pip list | grep cqlsh
+#### 7.2 cassandra-driver 버전 확인
+pip list | grep cass
