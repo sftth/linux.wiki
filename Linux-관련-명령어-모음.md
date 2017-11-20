@@ -79,6 +79,16 @@
 > `</Host>`<br>
 #### 출처 : http://wiki.gurubee.net/pages/viewpage.action?pageId=26739703&
 ## 3. Postgre 관련
+#### Postgresql 전체 테이블 조회
+select tablename from pg_tables;
+#### Postgresql 테이블 목록 가져오기
+select * from pg_tables where tableowner = 'username';
+#### Postgresql 전체 데이터베이스 조회
+select datname from pg_database
+#### Postgresql 사용자가 생성한 데이터베이스 목록 조회
+select datname from pg_database where datistemplate = false
+#### Postgresql 현재 db의 전체 스키마 조회
+select nspname from pg_catalog.pg_namespace
 ## 4. JDK 관련
 * TCServerMain : Unsupported major.minor version 52.0
 This issue is because of Java version mismatch.<br>
