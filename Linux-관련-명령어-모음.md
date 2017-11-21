@@ -7,7 +7,11 @@
 > `mv -r 원본폴더 목적지폴더`
 #### 1.4 리눅스 폴더 삭제
 > `rm -rf 폴더`
-
+#### 1.5 리눅스 로그 보기
+> tail -f log파일 <br>
+> tail -n 20 log파일 <br>
+#### 1.6 리눅스 파일 이름변경
+> mv test test2
 ## 2. Httpd 관련
 #### 2.1 check httpd list
 > `yum list httpd`
