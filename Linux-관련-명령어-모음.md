@@ -12,6 +12,9 @@
 > tail -n 20 log파일 <br>
 #### 1.6 리눅스 파일 이름변경
 > mv test test2
+#### 1.7 \r 제거
+cat FILE | tr -d '\r' > FILE
+
 ## 2. Httpd 관련
 #### 2.1 check httpd list
 > `yum list httpd`
