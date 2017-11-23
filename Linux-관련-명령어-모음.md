@@ -8,12 +8,12 @@
 #### 1.4 리눅스 폴더 삭제
 > `rm -rf 폴더`
 #### 1.5 리눅스 로그 보기
-> tail -f log파일 <br>
-> tail -n 20 log파일 <br>
+>  `tail -f log파일` <br>
+> `tail -n 20 log파일` <br>
 #### 1.6 리눅스 파일 이름변경
-> mv test test2
+> `mv test test2`
 #### 1.7 \r 제거
-cat FILE | tr -d '\r' > FILE
+> `cat FILE | tr -d '\r' > FILE`
 
 ## 2. Httpd 관련
 #### 2.1 check httpd list
