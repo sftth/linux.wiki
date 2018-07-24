@@ -14,6 +14,8 @@
 > `mv test test2`
 #### 1.7 \r 제거
 > `cat FILE | tr -d '\r' > FILE`
+#### 1.8 리눅스 서버 LISTEN 중인 포트 확인
+> netstat -tnlp
 
 ## 2. Httpd 관련
 #### 2.1 check httpd list
