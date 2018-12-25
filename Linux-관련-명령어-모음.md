@@ -16,6 +16,9 @@
 > `cat FILE | tr -d '\r' > FILE`
 #### 1.8 리눅스 서버 LISTEN 중인 포트 확인
 > netstat -tnlp
+#### 1.9 touch 명령어
+##### 1) 빈 파일 생성
+> touch test.txt
 
 ## 2. Httpd 관련
 #### 2.1 check httpd list
